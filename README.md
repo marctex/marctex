@@ -1,4 +1,4 @@
-## Hi, I am Marcelo Teixeira
+## Hi
 ### Welcome to my Github profile.👋
 
 <div align="center">
